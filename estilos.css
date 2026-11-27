@@ -1,0 +1,175 @@
+/* TEMAS VISUALES */
+:root {
+  color-scheme: light;
+  --fondo: #f5f8f4;
+  --texto: #222;
+  --superficie: #fff;
+  --acento: #245b38;
+  --borde: #ccc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --fondo: #171d19;
+    --texto: #f1f3f1;
+    --superficie: #252e28;
+    --acento: #367749;
+    --borde: #87958a;
+  }
+}
+
+/* GENERAL */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+header {
+  background: var(--acento);
+  color: #fff;
+  padding: 20px;
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #fff;
+}
+
+/* CONTENIDO */
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* CATALOGO */
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.destacado {
+  grid-column: span 2;
+}
+
+/* TARJETAS */
+article, fieldset {
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  padding: 15px;
+  margin-bottom: 15px;
+  min-width: 0;
+}
+
+article img {
+  width: 100%;
+  max-width: 300px;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* BOTONES */
+button, .boton {
+  background: var(--acento);
+  color: #fff;
+  padding: 10px;
+  border: 0;
+  cursor: pointer;
+  display: inline-block;
+  margin: 5px;
+}
+
+/* FORMULARIOS */
+input, select, textarea {
+  background: var(--superficie);
+  color: var(--texto);
+  border: 1px solid var(--borde);
+  accent-color: var(--acento);
+  padding: 7px;
+  max-width: 100%;
+  margin: 5px;
+}
+
+.campo {
+  margin: 12px 0;
+}
+
+/* FLEXBOX */
+.acciones, .buscador {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+/* FOOTER */
+footer {
+  padding: 20px;
+  text-align: center;
+  background: var(--acento);
+  color: #fff;
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+  .catalogo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOVILES */
+@media (max-width: 600px) {
+  .catalogo {
+    grid-template-columns: 1fr;
+  }
+
+  .destacado {
+    grid-column: auto;
+  }
+
+  .buscador, fieldset {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  main {
+    padding: 10px;
+  }
+
+  article img {
+    max-width: 100%;
+  }
+}
+
+main a:not(.boton) {
+  color: var(--texto);
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+button:focus-visible, .boton:focus-visible {
+  outline-color: var(--texto);
+}
