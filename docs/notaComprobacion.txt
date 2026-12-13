@@ -1,0 +1,26 @@
+MARTÍN TAPIA LÓPEZ - Nota de comprobación
+
+Anchos de 320, 375, 600, 768 y 1280 píxeles ✔
+
+Las tarjetas se adaptan al tamaño de la pantalla. No hay solapamientos, textos cortados
+(La imagen te use cover en el object fit para que tengan el mismo tamaño ns si eso lo das como mal profe
+si eso se puede cambiar el cover por contain y ya) ni desplazamiento horizontal. ✔
+
+La navegación con el teclado funciona correctamente. ✔
+
+Imágenes tienen texto alternativo, encabezados están ordenados correctamente y los colores tienen un contraste adecuado. ✔
+
+La prueba con el compi no he podido hacerla porque no he hecho el trabajo en clase. ✖
+
+===================
+
+EXTRA DEL SASS
+
+1. Variables Sass para al menos tres valores de diseño, como colores,
+espacios o bordes. Utiliza las variables en varias reglas. ✔
+
+2. Una regla anidada para organizar los estilos de un componente, sin crear
+anidamientos profundos. 
+
+3. Un mixin propio con parámetros, utilizado en dos variantes de un
+componente, por ejemplo dos estilos de botón. ✔

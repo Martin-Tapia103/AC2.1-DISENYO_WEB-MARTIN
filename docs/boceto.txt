@@ -1,0 +1,23 @@
+BOCETO
++-------------------+
+| PlantaTienda      | --- El header en ambos
+| Inicio | Catálogo |
+|     El titulo     |
++-------------------+
++-------------------+
+| Texto intro.      |
+| Descripción.      | --- index.html
+| Imagen            |
+| Botón Catalogo    |
++-------------------+
++-------------------+
+| Catálogo          |
+| Texto intro.      | --- catalogo.html
+| Imagen            |
+| Nombre, texto, €  |
+| Imagen            |
+| Nombre, texto, €  |
+| Otras dos tarjetas|
++-------------------+
+|     El footer     | --- en ambos.
++-------------------+
